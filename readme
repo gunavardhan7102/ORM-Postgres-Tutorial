@@ -1,0 +1,22 @@
+npm init -y
+npm i express
+npm i -D typescript @types/node @types/express (@types/node and @types/express is to make the typescript understand the node and express)
+npm i -D prisma (For prisma @types is not required because typescript understands the prisma, it has it's own typescript packages)
+<!-- npm i @prisma/client -->
+npm i @prisma/orm-postgres
+npx tsc --init (For tsconfig file)                                                                              
+npm i pg
+npm i -D @types/pg
+
+src - tsc
+dist - js
+
+To Run
+npx tsc   -- Compiles ts to js
+node index.js
+
+
+PostgresDB URL: postgresql://username:password@host:port/db
+
+
+To initiate Prisma : npx prisma init (Generated prisma config file)
