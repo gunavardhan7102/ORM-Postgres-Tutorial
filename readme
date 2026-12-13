@@ -19,4 +19,4 @@ node index.js
 PostgresDB URL: postgresql://username:password@host:port/db
 
 
-To initiate Prisma : npx prisma init (Generated prisma config file)
+To initiate Prisma : npx prisma orm init -y (Generated prisma config file)
