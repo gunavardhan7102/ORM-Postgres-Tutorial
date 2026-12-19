@@ -5,7 +5,7 @@ npm i -D prisma (For prisma @types is not required because typescript understand
 <!-- npm i @prisma/client -->
 npm i @prisma/orm-postgres
 npx tsc --init (For tsconfig file)                                                                              
-npm i pg
+npm i pg (Installing Postgres db)
 npm i -D @types/pg
 
 src - tsc
@@ -20,3 +20,16 @@ PostgresDB URL: postgresql://username:password@host:port/db
 
 
 To initiate Prisma : npx prisma orm init -y (Generated prisma config file)
+
+
+Short hsnd for all above commands:
+
+npm init -y
+npm i express
+npm i -D typescript
+npm i -D prisma
+npm i @prisma/orm-postgres
+npm i pg
+npm i -D @types/node @types/express @types/pg
+npx tsc --init
+npx prisma orm init -y
