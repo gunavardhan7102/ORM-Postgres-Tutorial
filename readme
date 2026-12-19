@@ -19,7 +19,7 @@ node index.js
 PostgresDB URL: postgresql://username:password@host:port/db
 
 
-To initiate Prisma : npx prisma orm init -y (Generated prisma config file)
+To initiate Prisma : npx prisma orm init --yes --target postgres --authoring psl (Generated prisma config file)
 
 
 Short hsnd for all above commands:
@@ -32,4 +32,4 @@ npm i @prisma/orm-postgres
 npm i pg
 npm i -D @types/node @types/express @types/pg
 npx tsc --init
-npx prisma orm init -y
+npx prisma orm init --yes --target postgres --authoring psl
