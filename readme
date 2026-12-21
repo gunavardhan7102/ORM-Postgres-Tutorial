@@ -21,8 +21,14 @@ PostgresDB URL: postgresql://username:password@host:port/db
 
 To initiate Prisma : npx prisma orm init --yes --target postgres --authoring psl (Generated prisma config file)
 
+To generate the tables in db run the below three commands:
 
-Short hsnd for all above commands:
+npx prisma contract emit
+npx prisma migration plan
+npx prisma db migrate --db "postgresql://postgres:your_password@localhost:5432/contract_db"
+
+
+Short hsnd for all above commands to set up project:
 
 npm init -y
 npm i express
